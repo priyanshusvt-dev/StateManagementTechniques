@@ -1,0 +1,23 @@
+﻿
+@{
+    ViewBag.Title = "About";
+}
+
+<h2>About</h2>
+<p>This is About page</p>
+
+
+<h3>Viewdata data is : @ViewData["Var1"]</h3>
+<h3>Viewbag data is : @ViewBag.Var2</h3>
+<h3>Tempdata data is : @TempData["Var3"]</h3>
+<h3>Session data is : @Session["Var4"]</h3>
+
+
+<ul>
+    @{ 
+        foreach(string i in (string[])Session["var5"])
+            {
+                <li>@i</li>
+            }
+    }
+</ul>
